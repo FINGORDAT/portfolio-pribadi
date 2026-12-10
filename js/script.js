@@ -3,14 +3,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const contactForm = document.getElementById("contactForm");
 
-    if (contactForm) {
-        contactForm.addEventListener("submit", function (event) {
-            event.preventDefault();
+if (contactForm) {
+    contactForm.addEventListener("submit", function () {
+        const button = contactForm.querySelector("button[type='submit']");
 
-            alert("Terima kasih! Pesan kamu berhasil dikirim.");
-
-            contactForm.reset();
-        });
-    }
-
+        button.disabled = true;
+        button.innerHTML = "Mengirim...";
+    });
+}
 });

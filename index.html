@@ -296,37 +296,39 @@
 
                     <h3>Kirim Pesan</h3>
 
-                    <form id="contactForm" action="#" method="post">
+                    
+<form id="contactForm" action="https://formspree.io/f/myejkbbd" method="POST">
 
-                        <div class="mb-3">
-                            <label class="form-label">Nama Lengkap</label>
-                            <input type="text" class="form-control"
-                                placeholder="Masukkan nama lengkap" required>
-                        </div>
+    <div class="mb-3">
+        <label class="form-label">Nama Lengkap</label>
+        <input type="text" name="nama" class="form-control"
+            placeholder="Masukkan nama lengkap" required>
+    </div>
 
-                        <div class="mb-3">
-                            <label class="form-label">Alamat Email</label>
-                            <input type="email" class="form-control"
-                                placeholder="Masukkan alamat email" required>
-                        </div>
+    <div class="mb-3">
+        <label class="form-label">Alamat Email</label>
+        <input type="email" name="_replyto" class="form-control"
+            placeholder="Masukkan alamat email" required>
+    </div>
 
-                        <div class="mb-3">
-                            <label class="form-label">Subjek Pesan</label>
-                            <input type="text" class="form-control"
-                                placeholder="Masukkan subjek pesan" required>
-                        </div>
+    <div class="mb-3">
+        <label class="form-label">Subjek Pesan</label>
+        <input type="text" name="_subject" class="form-control"
+            placeholder="Masukkan subjek pesan" required>
+    </div>
 
-                        <div class="mb-3">
-                            <label class="form-label">Isi Pesan</label>
-                            <textarea class="form-control" rows="5"
-                                placeholder="Tuliskan pesan kamu di sini..." required></textarea>
-                        </div>
+    <div class="mb-3">
+        <label class="form-label">Isi Pesan</label>
+        <textarea name="pesan" class="form-control" rows="5"
+            placeholder="Tuliskan pesan kamu di sini..." required></textarea>
+    </div>
 
-                        <button type="submit" class="contact-btn">
-                            Kirim Pesan <i class="bi bi-send"></i>
-                        </button>
+    <button type="submit" class="contact-btn">
+        Kirim Pesan <i class="bi bi-send"></i>
+    </button>
 
-                    </form>
+</form>
+
 
                 </div>
             </div>
